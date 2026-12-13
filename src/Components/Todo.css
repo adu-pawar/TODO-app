@@ -1,0 +1,95 @@
+.main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+}
+.cont{
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    height: 500px;
+    margin: 20px;
+    overflow: scroll;
+    scrollbar-width: none;
+    
+}
+.cont btn {
+    text-align: end;
+}
+
+
+.todo-card {
+    background: #ffffff;
+    width: 100%;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+.todo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.todo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.todo-header h3 {
+    font-size: 18px;
+    color: #1f2937;
+    margin: 0;
+}
+
+.todo-card p {
+    color: #6b7280;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.status {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.todo-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.todo-actions button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.start-btn {
+    background: #6366f1;
+}
+
+.delete-btn {
+    background: #ef4444;
+}
+
+.start-btn:hover {
+    background: #4338ca;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}
